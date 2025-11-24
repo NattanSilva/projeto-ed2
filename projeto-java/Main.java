@@ -4,6 +4,7 @@ import algoritmosordenacao.MergeSort;
 import algoritmosordenacao.QuickSort;
 import algoritmosordenacao.SelectionSort;
 import algoritmosordenacao.Utils;
+import algoritmosordenacao.IAlgoritmoOrdenacao;
 
 import java.util.Scanner;
 

@@ -1,3 +1,5 @@
+package algoritmosordenacao;
+
 public interface IAlgoritmoOrdenacao {
-    void ordenar(int[] vetor, int nElementos);
+    void ordenarVetor(int[] vetor);
 }
