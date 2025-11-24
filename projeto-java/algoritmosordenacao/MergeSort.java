@@ -1,3 +1,5 @@
+package algoritmosordenacao;
+
 public class MergeSort implements IAlgoritmoOrdenacao {
 
   @Override

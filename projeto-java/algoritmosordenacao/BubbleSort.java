@@ -1,11 +1,4 @@
-package ed2.projeto.algoritmosordenacao;
-
-/**
- * Implementação do algoritmo BubbleSort.
- * 
- * Autor original: Hilario Tomaz Alves de Oliveira
- * Ajustado e completado para o projeto.
- */
+package algoritmosordenacao;
 
 public class BubbleSort implements IAlgoritmoOrdenacao {
 

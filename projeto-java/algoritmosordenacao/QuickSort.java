@@ -1,3 +1,5 @@
+package algoritmosordenacao;
+
 public class QuickSort implements IAlgoritmoOrdenacao {
 
   public QuickSort() { }

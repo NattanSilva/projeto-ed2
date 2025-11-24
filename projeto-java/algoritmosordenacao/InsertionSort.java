@@ -1,3 +1,6 @@
+package algoritmosordenacao;
+
+
 public class InsertionSort implements IAlgoritmoOrdenacao {
 
   @Override

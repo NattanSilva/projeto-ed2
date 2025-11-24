@@ -1,3 +1,5 @@
+package algoritmosordenacao;
+
 public class SelectionSort implements IAlgoritmoOrdenacao {
 
   @Override

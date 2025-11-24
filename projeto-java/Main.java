@@ -1,4 +1,9 @@
-package ./algoritmosordenacao;
+import algoritmosordenacao.BubbleSort;
+import algoritmosordenacao.InsertionSort;
+import algoritmosordenacao.MergeSort;
+import algoritmosordenacao.QuickSort;
+import algoritmosordenacao.SelectionSort;
+import algoritmosordenacao.Utils;
 
 import java.util.Scanner;
 
